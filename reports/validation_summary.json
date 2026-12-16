@@ -1,0 +1,31 @@
+{
+  "holdout_detection_accuracy": 1.0,
+  "holdout_story_accuracy": 1.0,
+  "per_story_f1": {
+    "story_1": 1.0,
+    "story_2": 1.0,
+    "story_3": 1.0,
+    "story_4": 1.0,
+    "story_5": 1.0,
+    "story_6": 1.0,
+    "story_7": 1.0,
+    "story_8": 1.0,
+    "story_9": 1.0,
+    "story_10": 1.0
+  },
+  "lanl_3story_benchmark": {
+    "benchmark_name": "LANL-3Story-Frame-16bit-MEMS",
+    "healthy_f1_hz": 2.78,
+    "damaged_f1_hz": 2.56,
+    "mean_freq_error_pct": 2.304,
+    "localized_damaged_story": 1,
+    "localization_passed": true
+  },
+  "mems_16bit_field_resilience": {
+    "heatwave_44c_rejected": true,
+    "story3_quantized_detected": true,
+    "story3_quantized_pred": 3,
+    "story8_quantized_detected": true,
+    "story8_quantized_pred": 8
+  }
+}
